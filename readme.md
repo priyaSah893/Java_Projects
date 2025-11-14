@@ -152,8 +152,8 @@ document.querySelector('form').addEventListener('submit', async (e) => {
 
 ## 📬 Contact
 
-**Priyanshu Gautam**
-- GitHub: [@PriyanshuGautam15](https://github.com/PriyanshuGautam15)
+**Priya Sah**
+- GitHub: [@priyaSah893](https://github.com/priyaSah893)
 
 ---
 
